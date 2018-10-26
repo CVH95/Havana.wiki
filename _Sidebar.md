@@ -3,5 +3,5 @@
 * [Implementation](https://github.com/CVH95/Havana/wiki/Implementation)
 * [Usage](https://github.com/CVH95/Havana/wiki/Usage)
 * [Results and Conclusions](https://github.com/CVH95/Havana/wiki/Results-and-Conclusions)
-* [Authors](https://github.com/CVH95/Shangai/Havana/Authors)
-* [References](https://github.com/CVH95/Shangai/Havana/References)
+* [Authors](https://github.com/CVH95/Havana/wiki/Authors)
+* [References](https://github.com/CVH95/Havana/wiki/References)
