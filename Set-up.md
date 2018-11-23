@@ -64,8 +64,8 @@ Log into MySQL from the command line and create a user with privileges to access
  
 ```sh
  $ mysql -u root -p
- mysql> create user 'scs'@'<ip>' identified by 'scs2018';
- mysql> grant all privileges on *.* to 'scs'@'scs';
+ mysql> create user 'scs'@'localhost' identified by 'scs2018';
+ mysql> grant all privileges on *.* to 'scs'@'localhost';
  mysql> create database scs2018;
  mysql> quit
  ```
@@ -73,7 +73,7 @@ Log into MySQL from the command line and create a user with privileges to access
  If running on Ubuntu 16.04, open the .sql file and search \& replace the lines that contain `ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_520_ci;` with `ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_general_ci;`. Then, add _db\_export.sql_ to user _rsd_ under the name of _rsd2018_ with the command:
 
  ```sh
- $ mysql -u rsd -p scs2018 < db_export.sql 
+ $ mysql -u scs -p scs2018 < db_export.sql 
  ```
 
 ### 2. Setting up the server.
