@@ -1,6 +1,6 @@
 * [Home](https://github.com/CVH95/Havana/wiki/Home)
 * [Introduction](https://github.com/CVH95/Havana/wiki/Introduction)
-* [Set up](https://github.com/CVH95/Havana/wiki/Set-Up)
+* [Set up](https://github.com/CVH95/Havana/wiki/Set-up)
 * [Implementation](https://github.com/CVH95/Havana/wiki/Implementation)
 * [Results and Conclusions](https://github.com/CVH95/Havana/wiki/Results-and-Conclusions)
 * [Authors](https://github.com/CVH95/Havana/wiki/Authors)
