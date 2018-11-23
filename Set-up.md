@@ -131,7 +131,7 @@ Log into MySQL from the command line and create a user with privileges to access
  In the virtual environment:
 
  ```sh
- $ pip install flask-sqalchemy
+ $ pip install flask-sqlalchemy
  $ pip show sqlalchemy
 
  Name: SQLAlchemy
