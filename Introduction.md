@@ -34,3 +34,5 @@ The client uses the following methods to manage the workcell:
  - **PUT an specific order:** It is used to take an order of the available order list and assign it to the workcell. The ticket retrieved is the prove that the selected order belongs to this workcell and not to another. PUT method directed to _http://<server\_ip\_address>:5005/orders/<order\_id>/_.
  - **DELETE an order** from the database by using DELETE method with _http://<server\_ip\_address>:5005/orders/<order\_id>/_.
  - **POST a log entry:** Used to inform the system and record the status of the workcell. Posted into _http://<server\_ip\_address>:5005/log/_ .
+
+### Attacks
