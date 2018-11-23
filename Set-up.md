@@ -1,10 +1,10 @@
 # Set up
 
-### Setting up the database. 
+### 1. Setting up the database. 
 
 - **Install MySQL server:**
 
- In a new terminal (out of the virtual environment):
+ Open a terminal:
 
  ```sh
  $ sudo apt-get update
@@ -76,5 +76,97 @@ Log into MySQL from the command line and create a user with privileges to access
  $ mysql -u rsd -p scs2018 < db_export.sql 
  ```
 
-### Setting up the server.
+### 2. Setting up the server.
+
+ - **Install Flask:**
+
+ Install _python3 venv_ and create virtual environment:
+
+ ```sh
+ $ sudo apt-get install python3-venv
+ $ python3 -m venv venv
+ ```
+
+ Activate virtual environment and install Flask:
+
+ ```sh 
+ $ . venv/bin/activate
+ $ pip install --upgrade pip
+ $ pip install Flask
+ $ pip show Flask
+
+  Name: Flask
+  Version: 1.0.2
+  Summary: A simple framework for building complex web applications.
+  Home-page: https://www.palletsprojects.com/p/flask/
+  Author: Armin Ronacher
+  Author-email: armin.ronacher@active-4.com
+  License: BSD
+  Location: ../Workspace/WebProgramming/RSD2018/RSD2018/Server/venv/lib/python3.5/site-packages 
+  Requires: Jinja2, Werkzeug, itsdangerous, click
+  Required-by: Flask-SQLAlchemy, Flask-MySQL
+ ```
+ - **Install Flask-MySQL extension:**
+
+ In the virtual environment run:
+
+ ```sh
+ $ pip install flask-mysql
+ $ pip show flask-mysql
+
+ Name: Flask-MySQL
+ Version: 1.4.0
+ Summary: Flask simple mysql client
+ Home-page: https://github.com/cyberdelia/flask-mysql/
+ Author: Timothee Peignier
+ Author-email: timothee.peignier@tryphon.org
+ License: BSD
+ Location: ../RSD2018/RSD2018/Server/venv/lib/python3. 5/site-packages
+ Requires: Flask, PyMySQL
+ Required-by: 
+ ```
+
+ - **Install SQL-alchemy by Flask:**
+ 
+ In the virtual environment:
+
+ ```sh
+ $ pip install flask-sqalchemy
+ $ pip show sqlalchemy
+
+ Name: SQLAlchemy
+ Version: 1.2.13
+ Summary: Database Abstraction Library
+ Home-page: http://www.sqlalchemy.org
+ Author: Mike Bayer
+ Author-email: mike_mp@zzzcomputing.com
+ License: MIT License
+ Location: ../RSD2018/RSD2018/Server/venv/lib/python3.5/site-packages
+ Requires: 
+ Required-by: Flask-SQLAlchemy
+
+ # For python3:
+ $ pip install mysqlclient
+ $ pip show mysqlclient
+
+ Name: mysqlclient
+ Version: 1.3.13
+ Summary: Python interface to MySQL
+ Home-page: https://github.com/PyMySQL/mysqlclient-python
+ Author: INADA Naoki
+ Author-email: songofacandy@gmail.com
+ License: GPL
+ Location: ../RSD2018/RSD2018/Server/venv/lib/python3.5/site-packages
+ Requires: 
+ Required-by: 
+ ```
+
+### 3. Setting up the client.
+
+In other terminal, this can be installed inside or out of the virtual environment:
+
+```sh
+$ pip install requests
+$ pip install PyMySQL  
+```
 
