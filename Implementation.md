@@ -25,12 +25,13 @@ tcp        0      0 172.24.33.143:5000      0.0.0.0:*               LISTEN      
 $ sudo iptables -I INPUT -p tcp --dport 5000 -j ACCEPT
 ```
 
-#### Run the client.
+#### Run the client (from the RPi).
 
 The client does not need to be run form the VE. Pass the IP of the server as an argument:
 
 ```sh
-$ python mes_client.py <machine_ip_address>
+# Run with Python3
+$ python3 mes_client.py <server_ip_address>
 ```
 
 ### 2.2. Attacking the server.
