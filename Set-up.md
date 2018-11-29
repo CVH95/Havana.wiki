@@ -166,6 +166,7 @@ Log into MySQL from the command line and create a user with privileges to access
 In other terminal, this can be installed inside or out of the virtual environment:
 
 ```sh
+# Use SUDO on the Raspberry Pi
 $ pip install requests
 $ pip install PyMySQL  
 ```
