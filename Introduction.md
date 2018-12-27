@@ -14,6 +14,9 @@ RESTful API designed to run and process the orders that the workcell has to prod
    - Python Requests library.
    - PyMySQL.
 
+ - **Attacks:**
+   - Scapy.
+
 ### Server 
 
 The MES system is made in Python3 and is using Flask with a SQL extension for the REST API. The system also needs a MySQL v8 db to run. This database, contains 2 tables:
