@@ -173,6 +173,8 @@ $ pip install PyMySQL
 
 ### 4. Set up for the hacking codes.
 
+Create a new virtual environment into the attacks directory and install scapy:
+
 ```sh
 $ cd attacks/
 $ python -m venv venv
