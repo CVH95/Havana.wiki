@@ -171,3 +171,12 @@ $ pip install requests
 $ pip install PyMySQL  
 ```
 
+### 4. Set up for the hacking codes.
+
+```sh
+$ cd attacks/
+$ python -m venv venv
+$ . venv/bin/activate
+$ pip install --upgrade pip
+$ pip install scapy
+```
