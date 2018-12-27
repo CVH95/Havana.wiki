@@ -1,38 +1,6 @@
 # Implementation
 
 ## 1. Exploits.
+ 
 
-## 2. Usage. 
-
-### 2.1. Standard usage.
-
-#### Run the server.
-
-To run the server, pass the IP address in which the machine is going to run it as an argument. The port is already pre-configured to be 5005. From the virtual environment:
-
-```sh
-$ python rsd_2018_app.py <machine_ip_address>
-```
-
-To be able to access the server remotely, enable TCP/IP listening over local network:
-
-```sh
-# To check it:
-$ sudo netstat -tupln | grep ':5000'
-tcp        0      0 172.24.33.143:5000      0.0.0.0:*               LISTEN      7632/python3 
-
-# Enable connections on port 5000.
-$ sudo iptables -I INPUT -p tcp --dport 5000 -j ACCEPT
-```
-
-#### Run the client (from the RPi).
-
-The client does not need to be run form the VE. Pass the IP of the server as an argument:
-
-```sh
-# Run with Python3
-$ python3 mes_client.py <server_ip_address>
-```
-
-### 2.2. Attacking the server.
 
