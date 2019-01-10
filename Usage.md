@@ -2,7 +2,7 @@
 
 ### 1. Standard usage.
 
-#### Run the server.
+#### 1.1. Run the MES server.
 
 To run the server, pass the IP address in which the machine is going to run it as an argument. The port is already pre-configured to be 5005. From the virtual environment:
 
@@ -21,7 +21,10 @@ tcp        0      0 172.24.33.143:5000      0.0.0.0:*               LISTEN      
 $ sudo iptables -I INPUT -p tcp --dport 5000 -j ACCEPT
 ```
 
-#### Run the client (from the RPi).
+#### 1.2. Run the PLC's server.
+
+
+#### 1.3. Run the client (from the RPi).
 
 The client does not need to be run form the VE. Pass the IP of the server as an argument:
 
