@@ -30,4 +30,8 @@ The client does not need to be run form the VE. Pass the IP of the server as an 
 $ python3 mes_client.py <server_ip_address>
 ```
 
-### 2. Attacking the server: Denial of Service.
+### 2. Denial of Service.
+
+#### 2.1. HTTP Flood.
+
+#### 2.2. SYN Flood.
