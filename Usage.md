@@ -2,9 +2,19 @@
 
 ### 1. Standard usage.
 
+While testing the project the following addresses where used:
+
+ - MES Server: 
+    - IP = 192.168.1.100
+    - Port = 5000
+
+ - PLC Server:
+    - IP = 192.168.1.100
+    - Port = 3000
+
 #### 1.1. Run the MES server.
 
-To run the server, pass the IP address in which the machine is going to run it as an argument. The port is already pre-configured to be 5005. From the virtual environment:
+To run the server, pass the IP address in which the machine is going to run it as an argument. From the virtual environment:
 
 ```sh
 $ python rsd_2018_app.py <computer_ip_address>
@@ -23,10 +33,15 @@ $ sudo iptables -I INPUT -p tcp --dport 5000 -j ACCEPT
 
 #### 1.2. Run the PLC's server.
 
+The fake PLC server program is also a Python script that simulates the exact routine implemented in the actual PLC from the RSD workcell.
+
+```
+$ python3 plc_fake_server.py <computer_ip_address>
+```
 
 #### 1.3. Run the client (from the RPi).
 
-The client does not need to be run form the VE. Pass the IP of the server as an argument:
+The client does not need to be run form the VE. Pass the IPs of the MES and PLC servers as an argument:
 
 ```sh
 # Run with Python3
