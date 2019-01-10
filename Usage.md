@@ -70,11 +70,10 @@ Requires passing the attacking machine's IP as an argument. Intended target:
 $ python3 dos_syn.py <source_ip> <plc_server_ip> <plc_server_port>
 ```
 
+Alternatively, there is also an easier implementation targeting the PLC server which floods the socket with random messages to disrupt its behavior.
+
 ```
 $ python3 dos_socket.py <mes_server_ip> <mes_server_port>
 ```
-
-Alternatively, there is also an easier implementation targeting the PLC server which floods the socket with random messages to disrupt its behavior.
-
 
 ### 3. SQL Injection.
