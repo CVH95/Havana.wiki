@@ -52,6 +52,29 @@ $ python3 mes_client.py <server_ip_address>
 
 #### 2.1. HTTP Flood.
 
+Intended target:
+
+ - MES Server.
+
+```
+$ python3 dos_http.py <mes_server_ip> <mes_server_port>
+```
+
 #### 2.2. SYN Flood.
+
+Requires passing the attacking machine's IP as an argument. Intended target:
+
+ - PLC Server.
+
+```
+$ python3 dos_syn.py <source_ip> <plc_server_ip> <plc_server_port>
+```
+
+```
+$ python3 dos_socket.py <mes_server_ip> <mes_server_port>
+```
+
+Alternatively, there is also an easier implementation targeting the PLC server which floods the socket with random messages to disrupt its behavior.
+
 
 ### 3. SQL Injection.
