@@ -8,7 +8,7 @@
 
 Measured time that takes the server to process a response to a GET request on the home URL and at the _/orders_ page.
 
-```
+```sh
 $ cd other/
 
 # Under normal conditions
