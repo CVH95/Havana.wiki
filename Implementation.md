@@ -6,7 +6,7 @@
 
 ### 1.2. Results.
 
-Measured time that takes the server to process a response to a GET request on the home URL and at the _/orders_ page. Response times seem to increase, but this difference is so minimum (~1 ms) than it cannot be said that it is due to the attack or to random factors.
+Measured time that takes the MES server to process a response to a GET request on the home URL. Response times seem to increase, but this difference is so minimum (~1 ms) than it cannot be said that it is due to the attack or to random factors.
 
 ```sh
 $ python GET_time.py 192.168.1.100 5000
@@ -52,7 +52,7 @@ Response time = 21.9581127167 ms.
 
 ### 2.2. Results.
 
-Measured time that takes the server to process a response to a GET request on the home URL and at the _/orders_ page. HTTP flood proves to be much more effective than SYN flood.
+Measured time that takes the MES server to process a response to a GET request on the home URL and at the _/orders_ page. HTTP flood proves to be much more effective than SYN flood.
 
 ```sh
 $ cd other/
