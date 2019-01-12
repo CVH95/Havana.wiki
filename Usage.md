@@ -35,7 +35,7 @@ $ sudo iptables -I INPUT -p tcp --dport 5000 -j ACCEPT
 
 The fake PLC server program is also a Python script that simulates the exact routine implemented in the actual PLC from the RSD workcell.
 
-```
+```sh
 $ python3 plc_fake_server.py <computer_ip_address>
 ```
 
@@ -56,7 +56,7 @@ Intended target:
 
  - MES Server.
 
-```
+```sh
 $ python3 dos_http.py <mes_server_ip> <mes_server_port>
 ```
 
@@ -66,13 +66,13 @@ Requires passing the attacking machine's IP as an argument. Intended target:
 
  - PLC Server.
 
-```
+```sh
 $ python3 dos_syn.py <source_ip> <plc_server_ip> <plc_server_port>
 ```
 
 Alternatively, there is also an easier implementation targeting the PLC server which floods the socket with random messages to disrupt its behavior.
 
-```
+```sh
 $ python3 dos_socket.py <mes_server_ip> <mes_server_port>
 ```
 
