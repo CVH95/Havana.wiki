@@ -74,9 +74,29 @@ GET request to http://192.168.1.100:5000/orders
 Response time = 417.051076889 ms.
 ```
  
-## 3. SQL Injection.
+## 3. Boolean SQL Injection into the database
 
-### 3.1. The attack.
+Checking the vulnerability of the server app to SQL injection. Using Google Chrome _Advanced REST Client_ app to send requests.
 
-### 3.2. Results.
+### 3.1. Checking if the server is vulnerable.
+
+ - Payload: `"test' or 1=1#"` or `' and 1=1--`. Check after with `1=2`.
+ - These requests return TRUE and FALSE messages. The query _1=1_ is always true, so it will return a message from the app saying that everything is correct.  
+ - The query _1=2_ allows to get the answer for a FALSE query.
+ - If these results are obtained with such queries, then the server is vulnerable to SQL injection.
+
+### 3.2. Checking the version of MySQL.
+
+ - Payload: `"test’ or substring(@@version,1,1)=5#"`. Number _5_ at the end is the version number.
+ - If the resulting message is TRUE, then MySQL version is 5. If it returns FALSE, try with 4 or other versions.
+
+### 3.3. Getting the name of the database name length.
+
+ - Payload: `“test’ or length(database())=3#”`. Number _3_ at the end is the length of the DB's name. Try different values until the return message is TRUE.
+
+### 3.4. Getting the name of the database:
+
+ - Payload: `"test’ or substring(database(),1,1)=’a’#"`. The _a_ at the end is the first letter tried. Try until the the return message is TRUE. Then, to go for the next letter: `"test’ or substring(database(),2,1)=’a’#"`
+
+With the name of the database, it is possible to use the tool **SQLmap** of Kali Linux to get to the rest of the database: table names, column names and data.
 
