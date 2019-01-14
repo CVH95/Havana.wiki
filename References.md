@@ -12,3 +12,6 @@
 - What is an [HTTP Flood](https://www.incapsula.com/ddos/attack-glossary/http-flood.html)? Imperva Incapsula.
 
 ### SQL Injection attacks:
+
+ - Blind [SQL injection](http://www.danieledonzelli.com/ethical-hacking/blind-sql-injection-boolean-based/) - boolean based.
+ - SQL injection with [JSON](http://srandlabs.blogspot.com/2012/11/sql-injection-with-json_28.html).
