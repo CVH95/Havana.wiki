@@ -17,6 +17,8 @@ While testing the project the following addresses where used:
 To run the server, pass the IP address in which the machine is going to run it as an argument. From the virtual environment:
 
 ```sh
+$ cd server/
+$ . venv/bin/activate
 $ python rsd_2018_app.py <computer_ip_address>
 ```
 
@@ -36,6 +38,7 @@ $ sudo iptables -I INPUT -p tcp --dport 5000 -j ACCEPT
 The fake PLC server program is also a Python script that simulates the exact routine implemented in the actual PLC from the RSD workcell.
 
 ```sh
+$ cd plc/
 $ python3 plc_fake_server.py <computer_ip_address>
 ```
 
@@ -45,6 +48,7 @@ The client does not need to be run form the VE. Pass the IPs of the MES and PLC 
 
 ```sh
 # Run with Python3
+$ cd client_RPi
 $ python3 mes_client.py <server_ip_address>
 ```
 
@@ -52,28 +56,27 @@ $ python3 mes_client.py <server_ip_address>
 
 #### 2.1. HTTP Flood.
 
-Intended target:
-
- - MES Server.
+Run it by passing IP and port of the server as an argument.
 
 ```sh
+$ cd attacks/
 $ python3 dos_http.py <mes_server_ip> <mes_server_port>
 ```
 
 #### 2.2. SYN Flood.
 
-Requires passing the attacking machine's IP as an argument. Intended target:
-
- - PLC Server.
+Requires passing the attacking machine's IP also as an argument.
 
 ```sh
-$ python3 dos_syn.py <source_ip> <plc_server_ip> <plc_server_port>
+$ cd attacks/
+$ python3 dos_syn.py <source_ip> <mes_server_ip> <mes_server_port>
 ```
 
 Alternatively, there is also an easier implementation targeting the PLC server which floods the socket with random messages to disrupt its behavior.
 
 ```sh
-$ python3 dos_socket.py <mes_server_ip> <mes_server_port>
+$ cd attacks/
+$ python3 dos_socket.py <plc_server_ip> <plc_server_port>
 ```
 
 ### 3. SQL Injection.
