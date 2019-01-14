@@ -69,7 +69,11 @@ Requires passing the attacking machine's IP also as an argument.
 
 ```sh
 $ cd attacks/
-$ python3 dos_syn.py <source_ip> <mes_server_ip> <mes_server_port>
+$ sudo python dos_syn.py <source_ip> <mes_server_ip> <mes_server_port>
+
+# Alternatively, if Scapy was installed into the virtual environment, run it inside and with python3
+$ . venv/bin/activate
+$ sudo python3 dos_syn.py <source_ip> <mes_server_ip> <mes_server_port>
 ```
 
 Alternatively, there is also an easier implementation targeting the PLC server which floods the socket with random messages to disrupt its behavior.
