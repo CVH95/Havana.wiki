@@ -4,6 +4,8 @@
 
 ### 1.1. The attack.
 
+Using the python script `dos_syn.py`. It uses the library _scapy_ to create packets that are sent to the server from multiple ports (from port 5000 to port 50000) with a latency of 1 ms. 
+
 ### 1.2. Results.
 
 Measured time that takes the MES server to process a response to a GET request on the home URL. Response times seem to increase, but this difference is so minimum (~1 ms) than it cannot be said that it is due to the attack or to random factors.
@@ -50,6 +52,8 @@ Response time = 21.9581127167 ms.
 
 ### 2.1. The attack.
 
+Using the python script `dos_http.py`. The attack function consists on an endless loop of GET requests sent to the server. To increase its magnitude, several threaded process which run such function are created. GET requests are send to the two URLs or the server that refer to the two tables in the database (orders and log).
+
 ### 2.2. Results.
 
 Measured time that takes the MES server to process a response to a GET request on the home URL and at the _/orders_ page. HTTP flood proves to be much more effective than SYN flood.
@@ -76,7 +80,7 @@ Response time = 417.051076889 ms.
  
 ## 3. Boolean SQL Injection into the database
 
-Checking the vulnerability of the server app to SQL injection. Using Google Chrome _Advanced REST Client_ app to send requests.
+Checking the vulnerability of the server app to SQL injection. Using Google Chrome _Advanced REST Client_ app to send requests or using the python script `auto_sqli.py`. 
 
 ### 3.1. Checking if the server is vulnerable.
 
