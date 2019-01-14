@@ -77,3 +77,12 @@ $ python3 dos_socket.py <mes_server_ip> <mes_server_port>
 ```
 
 ### 3. SQL Injection.
+
+Using the script for automated scan:
+
+```sh
+cd attacks/
+python auto_sqli.py <server_ip> <server_port>
+```
+
+It can be done manually by sending POST requests with Google's ARC app, but it is too time consuming.
