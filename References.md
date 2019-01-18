@@ -16,3 +16,4 @@
  - Blind [SQL injection](http://www.danieledonzelli.com/ethical-hacking/blind-sql-injection-boolean-based/) - boolean based.
  - SQL injection with [JSON](http://srandlabs.blogspot.com/2012/11/sql-injection-with-json_28.html).
  - Python penetration testing: SQLi web attack. [Tutorialspoint](https://www.tutorialspoint.com/python_penetration_testing/python_penetration_testing_sqli_web_attack.htm).
+ - How to [test a REST API](https://appspider.help.rapid7.com/docs/how-to-test-a-rest-api).
