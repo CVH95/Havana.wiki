@@ -3,6 +3,7 @@
 ### General:
 
 - Robot System Design 2018 project [source page](https://github.com/CVH95/Vladivostok/wiki).
+- [YouTube](https://www.youtube.com/watch?v=LJqZS0AlBJw&t=26s) video demonstration on how the workcell operates.
 - [Guru99](https://www.guru99.com/what-is-hacking-an-introduction.html) Ethical Hacking.
 
 ### Denial of Service attacks:
